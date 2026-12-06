@@ -1,8 +1,10 @@
 # ProcureGuard — Evidence before approval
 
+Track: 03 / Vertical Agents. Specialty: construction procurement integrity, receipt reconciliation and bid scope comparison.
+Division: Students
 Team name: Aegis
-Repository URL: 
-Demo video URL: 
+Repository URL: https://github.com/JainilPatel567/ProcureGuard
+Demo video URL: https://www.youtube.com/watch?v=rQK6QO90aZs
 
 ## Inspiration
 A construction procurement decision spans vendors, bids, purchase orders, invoices and receipts. A low bid may exclude commissioning; a billed quantity may exceed the final receipt; apparently separate orders may cross an approval threshold in aggregate. We built an evidence layer that lets a reviewer investigate these discrepancies without losing the original context.
